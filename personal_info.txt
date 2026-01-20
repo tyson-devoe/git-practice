@@ -1,3 +1,4 @@
 Name: Tyson Devoe
 Favorite Subject: Computer Science
 Learning Git is fun!
+Learning git is fun!
